@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Trần Thị Tâm</title>
+    <style>
+        /* Đặt font và màu nền tổng thể */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: 60px auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            animation: fadeIn 1s ease;
+        }
+
+        header {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.1em;
+            margin-top: 5px;
+        }
+
+        section {
+            padding: 30px 50px;
+        }
+
+        h2 {
+            border-left: 5px solid #ff7eb3;
+            padding-left: 10px;
+            color: #ff5f7e;
+            margin-bottom: 15px;
+        }
+
+        .info p, .contact p {
+            font-size: 1.1em;
+            line-height: 1.6em;
+            margin: 8px 0;
+        }
+
+        .hobbies span {
+            display: inline-block;
+            background: #ffe1e6;
+            color: #ff5f7e;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-weight: 500;
+        }
+
+        .social a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            background: #1877f2;
+            padding: 10px 20px;
+            border-radius: 25px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            background: #145dbf;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #ff758c;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9em;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(30px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Trần Thị Tâm</h1>
+            <p>Học sinh lớp A2 - K59 - Phú Xuyên A</p>
+        </header>
+
+        <section class="info">
+            <h2>Thông tin cá nhân</h2>
+            <p><strong>Ngày sinh:</strong> 14/04/2008</p>
+            <p><strong>Giới tính:</strong> Nữ</p>
+            <p><strong>Địa chỉ:</strong> Phú Xuyên, Hà Nội</p>
+        </section>
+
+        <section class="hobbies">
+            <h2>Sở thích</h2>
+            <span>Xem phim</span>
+            <span>Du lịch</span>
+            <span>Chơi</span>
+            <span>Ngủ</span>
+            <span>Ăn uống</span>
+        </section>
+
+        <section class="contact">
+            <h2>Thông tin liên hệ</h2>
+            <p><strong>Số điện thoại:</strong> 096785xxxx</p>
+            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/tanie0_0" target="_blank">@tanie0_0</a></p>
+            <div class="social">
+                <a href="https://www.facebook.com/share/1A6LhjQdbe/?mibextid=wwXIfr" target="_blank">Facebook của tôi</a>
+            </div>
+        </section>
+
+        <footer>
+            © 2025 - Thiết kế bởi Trần Thị Tâm 💖
+        </footer>
+    </div>
+</body>
+</html>
